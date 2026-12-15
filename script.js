@@ -66,5 +66,5 @@
   });
 
   show(0);
-  bgA.style.backgroundImage = 'url("assets/hero.webp")';
+  bgA.style.backgroundImage = 'url("assets/hero.jpg")';
 })();
